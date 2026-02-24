@@ -1,0 +1,33 @@
+const SkillStaticData = require('./SkillStaticData')
+const SkillTypes = require('./SkillTypes')
+
+module.exports = new Map([
+    ["GhostBlade", new SkillStaticData({skillIdValue: 13, skillType: SkillTypes.ACTIVE_USE,needSkillAnimation: true, cooldownInMillis: () => 1000})],
+    ["GhostFlash", new SkillStaticData({skillIdValue: 14, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 2000})],
+    ["SoulShield", new SkillStaticData({ skillIdValue: 15, skillType: SkillTypes.ACTIVE_USE, isBuff: true, needSkillAnimation: true, cooldownInMillis: () => 30000})],
+    ["Wave", new SkillStaticData({skillIdValue: 18, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 2000})],
+    ["GhostSpear", new SkillStaticData({skillIdValue: 19, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 1000})],
+    ["DivineShield", new SkillStaticData({ skillIdValue: 20, skillType: SkillTypes.ACTIVE_USE, isBuff: true, needSkillAnimation: true, cooldownInMillis: () => 180000})],
+    ["Hurricane", new SkillStaticData({skillIdValue: 21, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 6000})],
+    ["DrainBlood", new SkillStaticData({skillIdValue: 28, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 11000})],
+    ["Collapse", new SkillStaticData({skillIdValue: 44, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 7100})],
+    ["PainofSoul", new SkillStaticData({skillIdValue: 22, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 15000})],
+    ["SpearofPain", new SkillStaticData({skillIdValue: 26, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 15000})],
+    ["JigukKing", new SkillStaticData({ skillIdValue: 36, skillType: SkillTypes.ACTIVE_USE, isBuff: true, needSkillAnimation: true, cooldownInMillis: () => 31000})],
+    ["JeungjangKing", new SkillStaticData({ skillIdValue: 37, skillType: SkillTypes.ACTIVE_USE, isBuff: true, needSkillAnimation: true, cooldownInMillis: () => 180000})],
+    ["AmplificationofBlood", new SkillStaticData({skillIdValue: 38, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 12000})],
+    ["WaveofEmperor", new SkillStaticData({skillIdValue: 39, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 13000})],
+    ["DeadmansHandOne", new SkillStaticData({skillIdValue: 72, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 13000})], //Attacker shaman
+    ["DeadmansHandTwo", new SkillStaticData({skillIdValue: 73, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 13000})], //Buffer Shaman
+    ["JigukKingofTaein", new SkillStaticData({ skillIdValue: 50, skillType: SkillTypes.ACTIVE_USE, isBuff: true, needSkillAnimation: true, cooldownInMillis: () => 300000})],
+    ["JeungjangKingofTaein", new SkillStaticData({ skillIdValue: 51, skillType: SkillTypes.ACTIVE_USE, isBuff: true, needSkillAnimation: true, cooldownInMillis: () => 300000})],
+    ["thGangshin", new SkillStaticData({ skillIdValue: 93, skillType: SkillTypes.ACTIVE_USE, isBuff: true, needSkillAnimation: true, cooldownInMillis: () => 300000})],
+    ["SpiritWave", new SkillStaticData({skillIdValue: 90, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 5100})],
+    ["Doggebi", new SkillStaticData({skillIdValue: 92, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 12000})],
+    ["LightningBombardment", new SkillStaticData({ skillIdValue: 216, skillType: SkillTypes.ACTIVE_ONCE, needCoords: true, needSkillAnimation: true, cooldownInMillis: () => 34100 })],
+    ["FerociousDestruction", new SkillStaticData({skillIdValue: 217, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 37000})],
+    ["AmplificationofBlood2", new SkillStaticData({skillIdValue: 52, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: false, cooldownInMillis: () => 13000})],
+    ["SoulBlow", new SkillStaticData({skillIdValue: 52, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 13000})],
+    ["RisingKing", new SkillStaticData({skillIdValue: 91, skillType: SkillTypes.ACTIVE_USE, needSkillAnimation: true, cooldownInMillis: () => 15000})],
+    ["Liberation", new SkillStaticData({ skillIdValue: 75, skillType: SkillTypes.ACTIVE_USE, isBuff: true, needSkillAnimation: true, cooldownInMillis: () => 45000 })],
+])

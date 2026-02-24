@@ -1,0 +1,1 @@
+start cmd /k node --max-old-space-size=2048 .\src\index.js
